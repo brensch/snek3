@@ -54,7 +54,7 @@ BLOCKS      ?= 6
 EVAL_EVERY  ?= 5
 EVAL_GAMES  ?= 32
 RELATIVE_EVERY ?= 20
-MAX_TURNS   ?= 200
+MAX_TURNS   ?= 1000  # high safety cap; real games end well before this. 0 = truly uncapped (play to terminal). Capped games score as draws, so keep this high.
 SAMPLE_GAMES ?= 16
 SAMPLE_EVERY ?= 1
 KEEP_GAMES   ?= 40
