@@ -60,7 +60,7 @@ SAMPLE_EVERY ?= 1
 KEEP_GAMES   ?= 40
 RECORD_GAMES ?= 4
 RECORD_EVERY ?= 20
-RUN_ID      ?=
+RUN_ID      ?= 20260628-143633  # `make server` resumes this run by default; override RUN_ID=<id> or FRESH=1 for a new one
 FRESH       ?=
 ARGS        ?=
 
